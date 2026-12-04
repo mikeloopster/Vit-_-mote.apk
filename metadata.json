@@ -1,0 +1,6 @@
+{
+  "name": "Vitmote",
+  "description": "Universal Wi-Fi & Bluetooth remote hub, wireless touchpad & keyboard, local media streamer, Emulator X dual-device control, and AI device assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
